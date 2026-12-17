@@ -10,9 +10,11 @@ Artifacts: [Final Report (PDF)](reports/final_report.pdf) | [Publication Figures
 
 ## Team Members
 
+Group course project (CSE 572, ASU, Group 29); primary ownership as in the submitted report, joint work noted.
+
 | Member | Email | Primary Workstreams |
 | --- | --- | --- |
-| **Siddanagouda Patil** | `spati193@asu.edu` | Live `git merge-tree` batch replay pipeline, conflict taxonomy classifier, pre-t0 repository snapshot extraction, Stage 2 monotonic LightGBM risk modeling and nested OOF isotonic calibration, end-to-end pipeline orchestration and runtime caching, automated pytest/CI suite, and the 3-tab offline Streamlit demo with model exporter. |
+| **Siddanagouda Patil** | `spati193@asu.edu` | **Distributed data infrastructure:** concurrent, checkpointed `git merge-tree` replay producing ground-truth labels for 1,936 PR pairs across 370 repositories (per-repository worker pool, resumable JSONL checkpoint, bounded-disk bare-clone lifecycle, git timeouts) and pre-t0 snapshot extraction; co-developed the DuckDB AIDev ingestion with Kanishq Upadhyay. **Backend:** end-to-end pipeline orchestration and runtime caching, automated pytest/CI suite, 3-tab offline Streamlit demo with model exporter; co-developed the repository-isolated SimPy scheduler and matched random baseline with Kanishq Upadhyay. **AI/ML:** conflict taxonomy classifier, Stage 2 monotonic LightGBM risk model, nested out-of-fold isotonic calibration; co-developed Stage 1 localization fixes and the leakage audit harness, ablations and taxonomy SHAP with Mitansh Maheshwari, and the baselines, cluster-bootstrap CIs and transfer evaluation with Kanishq Upadhyay. |
 | **Mitansh Maheshwari** | `mmahesh9@asu.edu` | 20% unseen-repository holdout and temporal split utilities, Stage 1 hybrid BM25 + MiniLM localization and `FootprintRanker` features (30d/90d churn and pairwise FP-Growth co-change), Leakage Audit Harness, ablation suite, taxonomy-grouped TreeSHAP analysis, and publication figures. |
 | **Kanishq Upadhyay** | `kupadhy9@asu.edu` | DuckDB AIDev ingestion schema, ranking metrics and 1,000-resample repository-cluster bootstrap CIs, baseline models (Logistic Regression, Single-Stage No-Footprint, True Footprint Oracle, and regularized Owhadi-Kareshk Post-Exec), repository-isolated SimPy queue scheduler with matched Random Holding Baseline, and Same-to-Cross-Agent transfer evaluation. |
 
